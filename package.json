@@ -1,0 +1,12 @@
+{
+    "name": "hottel-web",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "flutter build web --release --web-renderer canvaskit",
+        "start": "serve build/web",
+        "deploy": "vercel --prod"
+    },
+    "devDependencies": {
+        "serve": "^14.2.3"
+    }
+}
