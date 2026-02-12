@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "227814863809",
+    "project_id": "rayhine-1f227",
+    "storage_bucket": "rayhine-1f227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227814863809:android:569a863a377c5a13c1f540",
+        "android_client_info": {
+          "package_name": "com.kingrittik.hotel_management"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227814863809-8gsd04b4ajklq4n7lkoc1botf0rt6ta8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGWzrLnlV8TEuXpX2jhZW4FrRKd7EHIKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227814863809-8gsd04b4ajklq4n7lkoc1botf0rt6ta8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "227814863809-6i4fprj9np1m3ejqs28nhf4csbsgfaem.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kingrittik.hotelManagement"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
